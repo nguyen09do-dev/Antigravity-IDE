@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx antigravity-ide)",
+      "Bash(git clone:*)",
+      "Bash(dir \"E:\\\\Antigravity code\")",
+      "Bash(dir /a \"E:\\\\Antigravity code\")",
+      "Bash(python -m pytest:*)",
+      "Bash(findstr:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
